@@ -1,0 +1,14 @@
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/bin/Debug/net10.0/String
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/bin/Debug/net10.0/String.deps.json
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/bin/Debug/net10.0/String.runtimeconfig.json
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/bin/Debug/net10.0/String.dll
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/bin/Debug/net10.0/String.pdb
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/obj/Debug/net10.0/String.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/obj/Debug/net10.0/String.AssemblyInfoInputs.cache
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/obj/Debug/net10.0/String.AssemblyInfo.cs
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/obj/Debug/net10.0/String.csproj.CoreCompileInputs.cache
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/obj/Debug/net10.0/String.dll
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/obj/Debug/net10.0/refint/String.dll
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/obj/Debug/net10.0/String.pdb
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/obj/Debug/net10.0/String.genruntimeconfig.cache
+/Users/alekseykhromov/Library/Mobile Documents/com~apple~CloudDocs/My Cloud/GameDev/Разработчик uninty/2 CSharp/String/String/obj/Debug/net10.0/ref/String.dll
